@@ -12,7 +12,7 @@ This project applies machine learning techniques to analyse and predict vehicle 
 
 ## Dataset
 - Dataset: Auto MPG
-- Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/9/auto+mpg)
+- Source: [Kaggle](https://www.kaggle.com/datasets/uciml/autompg-dataset)
 - Records: 398
 - Original columns: 9
 
@@ -56,7 +56,7 @@ streamlit run app.py
 ```
 
 ## Author
-Machine Learning Basics – DAI022
+Raymond Mbuthi Kariuki
 
 ## Project Status
 Completed academic machine learning project.
